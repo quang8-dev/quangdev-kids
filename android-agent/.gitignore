@@ -1,0 +1,14 @@
+# Build output
+.gradle/
+build/
+app/build/
+dist/*.apk
+
+# May ca nhan
+local.properties
+*.keystore
+*.jks
+
+# IDE
+.idea/
+*.iml

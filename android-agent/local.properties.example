@@ -1,0 +1,5 @@
+# Sao chep thanh local.properties va sua duong dan Android SDK tren may ban.
+# Windows vi du: sdk.dir=C\:\\Users\\TenBan\\AppData\\Local\\Android\\Sdk
+# macOS vi du:   sdk.dir=/Users/TenBan/Library/Android/sdk
+# Linux vi du:   sdk.dir=/home/TenBan/Android/Sdk
+sdk.dir=

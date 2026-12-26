@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QuangDev Kids</string>
+    <string name="device_admin_label">QuangDev Kids - Bảo vệ thiết bị</string>
+    <string name="device_admin_description">Giúp bố mẹ khóa thiết bị theo lịch, giới hạn ứng dụng và chống gỡ ứng dụng khi chưa nhập PIN bố mẹ. Không đọc tin nhắn, danh bạ hay nội dung của bé.</string>
+    <string name="service_notification_title">QuangDev Kids đang bảo vệ thiết bị này</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- May chu QuangDev Kids chay tren laptop trong mang nha (http://IP:8795)
+     nen can cho phep http khong ma hoa trong mang noi bo.
+     Neu sau nay may chu co HTTPS, hay tat cleartext tai day. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

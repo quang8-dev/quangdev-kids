@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Khien xanh navy + dau tich vang: bieu tuong bao ve cua QuangDev Kids -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,14 L84,24 L84,52 C84,72 71,86 54,94 C37,86 24,72 24,52 L24,24 Z" />
+    <path
+        android:fillColor="#0F2A4A"
+        android:pathData="M54,20 L78,28.5 L78,52 C78,68.5 67.5,80.5 54,87.5 C40.5,80.5 30,68.5 30,52 L30,28.5 Z" />
+    <path
+        android:fillColor="#F2B705"
+        android:pathData="M47.5,66 L36,54.5 L41,49.5 L47.5,56 L67,36.5 L72,41.5 Z" />
+</vector>
